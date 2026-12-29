@@ -56,6 +56,10 @@ The comparison of human and chimpanzee insulin precursor sequences revealed two 
 
 The remaining aligned positions were identical.
 
+Both substitutions are located within the 24-amino-acid signal peptide region of preproinsulin. During insulin biosynthesis, this signal peptide is removed before proinsulin is formed into mature insulin through further processing.
+
+Therefore, the observed substitutions do not directly alter the primary amino acid sequences of mature insulin. However, their possible effects on precursor processing or intracellular transport cannot be determined from sequence analysis alone.
+
 These findings demonstrate a high degree of sequence conservation between the two insulin precursor proteins.
 
 ## 📁 Repository Structure
@@ -73,6 +77,10 @@ insulin-sequence-analysis/
     ├── human_insulin_blast_results.txt
     └── human_chimpanzee_alignment.aln
 ```
+
+## 📝 Detailed Research Notes
+
+For detailed methodology, observations, interpretations and study limitations, refer to [research_notes.md](research_notes.md).
 
 ## 📚 References and Resources
 
