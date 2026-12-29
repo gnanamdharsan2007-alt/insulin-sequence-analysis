@@ -188,33 +188,47 @@ However, their possible effects on precursor processing or intracellular transpo
 
 ## 7. Overall Results and Discussion
 
-The comparative analysis of human and chimpanzee insulin precursor sequences demonstrated a high degree of sequence similarity.
+The comparative analysis of human and chimpanzee insulin precursor protein sequences demonstrated a high degree of sequence similarity.
 
-The BLASTp analysis identified the chimpanzee insulin preproprotein as a highly similar sequence, showing 98.18% identity and 100% query coverage.
+The BLASTp analysis identified the chimpanzee insulin preproprotein as a highly similar sequence, showing 98.18% sequence identity and 100% query coverage.
 
-Multiple sequence alignment using Clustal Omega further revealed two amino acid substitutions at positions 12 and 23.
+Multiple sequence alignment using Clustal Omega revealed two amino acid substitutions at positions 12 and 23. The remaining amino acid positions were identical between the two sequences.
 
-The remaining amino acid positions were identical between the two sequences.
+Both substitutions were located within the 24-amino-acid signal peptide region of preproinsulin. Since the signal peptide is removed during insulin biosynthesis, these substitutions do not directly alter the primary amino acid sequences of mature insulin.
 
-Together, these findings demonstrate the conservation of insulin precursor sequences between humans and chimpanzees and provide an example of how computational bioinformatics tools can be used to investigate molecular similarities and differences across species.
+These findings demonstrate the high conservation of insulin precursor sequences between humans and chimpanzees. They also illustrate how comparative bioinformatics analysis can identify molecular similarities and variations between closely related species.
+
+Further experimental studies would be necessary to investigate whether the observed signal peptide substitutions have any effects on insulin precursor processing or transport.
 
 ---
 
-## 8. Files and Project Organisation
+## 8. Limitations of the Study
 
-The following files were maintained during the analysis:
+1. The analysis was limited to human and chimpanzee insulin precursor protein sequences.
+
+2. BLASTp and Clustal Omega provided information about sequence similarity and amino acid variations but did not experimentally establish protein structure or biological function.
+
+3. The possible effects of the two signal peptide substitutions on precursor processing and intracellular transport were not investigated experimentally.
+
+4. No laboratory experiments were performed to measure insulin secretion, processing efficiency or biological activity.
+
+5. The findings are based on the selected reference protein sequences and computational analysis.
+
+Further structural, functional and experimental investigations would be required to understand the biological significance of the observed amino acid substitutions.
+
+---
+## 9. Files and Project Organisation
+
+The following files were maintained during the analysis.
 
 ### Input Sequences
-
 - `human_insulin.fasta`
 - `chimpanzee_insulin.fasta`
 
 ### Research Documentation
-
 - `research_notes.md`
 
 ### Computational Results
-
 - `human_insulin_blast_results.txt`
 - `human_chimpanzee_alignment.aln`
 
@@ -222,10 +236,21 @@ The original sequence files, research notes and computational outputs were organ
 
 ---
 
-## 9. References and Resources
+## 10. References and Resources
 
-1. National Center for Biotechnology Information (NCBI) – Protein Database: https://www.ncbi.nlm.nih.gov/protein/
-2. NCBI BLAST – Basic Local Alignment Search Tool: https://blast.ncbi.nlm.nih.gov/Blast.cgi
-3. UniProt – Universal Protein Resource: https://www.uniprot.org/
-4. Clustal Omega – Multiple Sequence Alignment Tool: https://www.ebi.ac.uk/jdispatcher/msa/clustalo
+### Protein Sequence Databases
+
+1. UniProt Consortium. UniProt Knowledgebase (UniProtKB). Human insulin precursor, accession P01308.1. https://www.uniprot.org/uniprotkb/P01308/entry
+
+2. National Center for Biotechnology Information (NCBI). NCBI Protein Database. Chimpanzee insulin preproprotein, accession NP_001008996.1. https://www.ncbi.nlm.nih.gov/protein/NP_001008996.1
+
+### Bioinformatics Tools and Publications
+
+3. Altschul, S. F., Gish, W., Miller, W., Myers, E. W., & Lipman, D. J. (1990). Basic local alignment search tool. *Journal of Molecular Biology, 215*(3), 403–410. https://doi.org/10.1016/S0022-2836(05)80360-2
+
+4. Sievers, F., Wilm, A., Dineen, D., et al. (2011). Fast, scalable generation of high-quality protein multiple sequence alignments using Clustal Omega. *Molecular Systems Biology, 7*, 539. https://doi.org/10.1038/msb.2011.75
+
+5. National Center for Biotechnology Information. BLAST: Basic Local Alignment Search Tool. https://blast.ncbi.nlm.nih.gov/Blast.cgi
+
+6. European Bioinformatics Institute. Clustal Omega. https://www.ebi.ac.uk/jdispatcher/msa/clustalo
 
