@@ -174,13 +174,15 @@ The remaining aligned positions were identical.
 
 ### 6.5 Interpretation
 
-The alignment indicates a high degree of sequence conservation between human and chimpanzee insulin precursors.
+The alignment indicates a high degree of sequence conservation between human and chimpanzee insulin precursor proteins.
 
-Only two amino acid substitutions were observed across the 110-amino-acid sequences.
+Only two amino acid substitutions were observed across the 110-amino-acid sequences, at positions 12 and 23.
 
-These variations demonstrate that closely related organisms can share highly conserved protein sequences while retaining certain amino acid differences.
+Both substitutions are located within the 24-amino-acid signal peptide region of preproinsulin. This signal peptide is removed during insulin biosynthesis before the formation of mature insulin.
 
-Further structural and functional studies would be required to determine the biological significance of these substitutions.
+Therefore, the observed substitutions do not directly alter the primary amino acid sequences of the mature insulin A and B chains.
+
+However, their possible effects on precursor processing or intracellular transport cannot be established from sequence alignment alone. Further experimental studies would be required to investigate their biological significance.
 
 ---
 
